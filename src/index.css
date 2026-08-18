@@ -201,6 +201,47 @@ p {
   margin-top: 2rem;
 }
 
+.profile-panel {
+  display: flex;
+  justify-content: center;
+}
+
+.profile-frame {
+  width: min(100%, 520px);
+  min-height: 560px;
+  border-radius: 2rem;
+  overflow: hidden;
+  background: linear-gradient(135deg, #dbeafe, #e2e8f0);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.profile-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  padding: 2rem;
+  text-align: center;
+  color: #1e3a8a;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.14), rgba(255, 255, 255, 0.7));
+}
+
 .hero-card {
   padding: 2rem;
   border-radius: 1.5rem;

@@ -1,4 +1,8 @@
+import { useState } from 'react';
+
 function Hero() {
+  const [imageError, setImageError] = useState(false);
+
   return (
     <section id="home" className="hero">
       <div className="container hero-grid">
@@ -14,14 +18,19 @@ function Hero() {
             <a href="/resume/Omm-Prakash-Barik-Resume.pdf" className="btn btn-secondary" download>Download Resume</a>
           </div>
         </div>
-        <div className="hero-card shadow-glow">
-          <h3>Professional Snapshot</h3>
-          <p>
-            Seeking internship and early-career opportunities in software engineering with a long-term goal of specializing in Java backend development.
-          </p>
-          <div className="project-footer">
-            <span className="badge">Core Java Internship</span>
-            <span className="badge">Hackathon Participant</span>
+
+        <div className="profile-panel">
+          <div className="profile-frame">
+            {!imageError ? (
+              <img
+                src="/profile-photo.jpg"
+                alt="Omm Prakash Barik"
+                className="profile-image"
+                onError={() => setImageError(true)}
+              />
+            ) : (
+              <div className="profile-fallback">Add Your Photo</div>
+            )}
           </div>
         </div>
       </div>
