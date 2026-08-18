@@ -1,19 +1,19 @@
 function Projects() {
   const projectPlaceholders = [
     {
-      title: 'Portfolio Website',
-      description: 'A modern React portfolio that showcases my education, project work, certifications, and contact details with a polished, responsive design.',
-      technologies: ['React', 'Vite', 'CSS'],
+      title: 'Professional Portfolio Website',
+      description: 'A responsive personal portfolio designed to present my academic journey, technical skills, work experience, certifications, and professional profile in a recruiter-friendly format.',
+      technologies: ['React', 'Vite', 'Responsive UI'],
     },
     {
-      title: 'Software Engineering Focus',
-      description: 'A personal profile site crafted to highlight backend-oriented growth, internship readiness, and ongoing technical learning.',
-      technologies: ['Frontend', 'Accessibility', 'UI Design'],
+      title: 'Software Engineering Profile',
+      description: 'A clean, career-focused web presence showcasing my backend learning path, internship readiness, and long-term goal of becoming a Java software engineer.',
+      technologies: ['Frontend', 'UX Design', 'Career Branding'],
     },
     {
-      title: 'Career Showcase',
-      description: 'A live-ready presentation of my academic journey, experience, and future goals designed for recruiters and collaborators.',
-      technologies: ['Portfolio', 'Networking', 'Career Growth'],
+      title: 'Career Showcase Platform',
+      description: 'A live portfolio experience built to communicate my strengths, achievements, and career direction clearly to recruiters, hiring teams, and collaborators.',
+      technologies: ['Portfolio', 'Networking', 'Professional Growth'],
     },
   ];
 
@@ -26,12 +26,18 @@ function Projects() {
       <div className="cards-grid">
         {projectPlaceholders.map((project, index) => (
           <div key={index} className="project-card shadow-glow">
+            <div className="project-header">
+              <span className="badge">Featured Work</span>
+            </div>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
-            <div className="badge">Technologies</div>
-            <p>{project.technologies.join(' • ')}</p>
+            <div className="project-tags">
+              {project.technologies.map((tech) => (
+                <span key={tech} className="tech-tag">{tech}</span>
+              ))}
+            </div>
             <div className="project-footer">
-              <a href="#go-live" className="btn btn-primary">Go Live</a>
+              <a href="#go-live" className="btn btn-primary">View Portfolio</a>
               <a href="#contact" className="btn btn-secondary">Contact Me</a>
             </div>
           </div>

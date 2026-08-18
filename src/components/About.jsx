@@ -8,18 +8,18 @@ function About() {
       <div className="section-grid">
         <div className="info-card">
           <p>
-            I am a Computer Science student who has completed the 2nd year of my B.Tech. I have built a foundation in HTML, CSS, JavaScript, and Core Java, and I am developing my skills in React.js.
+            I am a Computer Science student currently pursuing my B.Tech degree with a strong interest in software engineering and backend development. My foundation includes HTML, CSS, JavaScript, and Core Java, and I am actively expanding my skill set through practical projects and learning.
           </p>
           <p>
-            I completed a Core Java summer internship at CTTC and I have participated in two hackathons. My career goal is to become a Software Engineer with a specialization in Java Backend Development.
+            I have completed a Core Java internship and participated in hackathons, which helped me strengthen my problem-solving, collaboration, and software development mindset. My long-term career goal is to become a Java Backend Engineer focused on building scalable, reliable systems.
           </p>
         </div>
         <div className="info-card">
           <h3>What I bring</h3>
           <ul>
-            <li>Clear technical focus on backend development and Java fundamentals</li>
-            <li>Hands-on training through Core Java coursework and internship experience</li>
-            <li>Positive learning mindset for frameworks, algorithms, and backend systems</li>
+            <li>Strong focus on Java fundamentals and backend-oriented development</li>
+            <li>Hands-on exposure through internships, coursework, and project work</li>
+            <li>Continuous learning mindset for frameworks, problem solving, and software design</li>
           </ul>
         </div>
       </div>

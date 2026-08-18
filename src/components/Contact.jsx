@@ -12,18 +12,22 @@ function Contact() {
         <div className="contact-list">
           <div>
             <h3>Email</h3>
-            <p>[your-email@example.com]</p>
+            <p>ommprakashbarik265@gmail.com</p>
           </div>
           <div>
             <h3>GitHub</h3>
-            <p>[github.com/your-username]</p>
+            <p>github.com/ommprakashbarik33</p>
           </div>
           <div>
             <h3>LinkedIn</h3>
-            <p>[linkedin.com/in/your-profile]</p>
+            <p>linkedin.com/in/ommprakashbarik33</p>
           </div>
         </div>
-        <a href="mailto:your-email@example.com" className="btn btn-primary">Send Email</a>
+        <div className="contact-actions">
+          <a href="mailto:ommprakashbarik265@gmail.com" className="btn btn-primary">Send Email</a>
+          <a href="https://github.com/ommprakashbarik33" className="btn btn-secondary" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://acesse.one/bxri66t" className="btn btn-secondary" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
       </div>
     </section>
   );

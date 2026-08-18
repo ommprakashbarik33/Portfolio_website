@@ -8,9 +8,9 @@ function Education() {
       <div className="timeline">
         <div className="timeline-card shadow-glow">
           <span className="badge">B.Tech</span>
-          <h3>Second Year Computer Science Student</h3>
-          <p>Currently completed the 2nd year of B.Tech. Details for college and year of graduation are available as placeholders.</p>
-          <p><strong>Institution:</strong> [Your College / University Name]</p>
+          <h3>Computer Science and Engineering</h3>
+          <p>Currently pursuing my B.Tech degree in Computer Science, with a focus on building a solid academic and practical base in software engineering and backend development.</p>
+          <p><strong>Progress:</strong> 2nd year completed</p>
         </div>
       </div>
     </section>

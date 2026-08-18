@@ -43,10 +43,10 @@ function App() {
           <div className="go-live-card shadow-glow">
             <div className="section-header">
               <p className="eyebrow">Go Live</p>
-              <h2>My portfolio is now live and ready to share</h2>
+              <h2>My portfolio is now live and ready for opportunities</h2>
             </div>
             <p className="go-live-text">
-              This website is live online and highlights my projects, experience, and contact details in one place.
+              This portfolio brings together my academic background, internship exposure, technical strengths, and project work in a concise, professional format for recruiters and collaborators.
             </p>
             <div className="hero-actions">
               <a href="#projects" className="btn btn-primary">Explore Projects</a>

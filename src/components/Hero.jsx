@@ -32,6 +32,10 @@ function Hero() {
               <div className="profile-fallback">Add Your Photo</div>
             )}
           </div>
+          <div className="profile-badges">
+            <span className="badge">Java Developer in Training</span>
+            <span className="badge">B.Tech CS Student</span>
+          </div>
         </div>
       </div>
     </section>

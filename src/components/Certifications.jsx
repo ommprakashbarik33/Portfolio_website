@@ -2,21 +2,31 @@ function Certifications() {
   const certificates = [
     {
       title: 'Core Java Course Certificate',
-      organization: '[Issuing Organization]',
-      date: '[Date Placeholder]',
-      file: '/certificates/core-java-course.pdf',
+      organization: 'Core Java Training',
+      date: '2024',
+      file: '/corejava-certificate.jpg',
+      image: '/corejava-certificate.jpg',
     },
     {
-      title: 'Core Java Internship Certificate',
+      title: 'Internship Certificate',
       organization: 'CTTC',
-      date: '[Date Placeholder]',
-      file: '/certificates/core-java-internship.pdf',
+      date: '2024',
+      file: '/internship-certificate.jpg',
+      image: '/internship-certificate.jpg',
     },
     {
-      title: 'HTML & CSS Certificate',
-      organization: '[Issuing Organization]',
-      date: '[Date Placeholder]',
-      file: '/certificates/html-css-certificate.pdf',
+      title: 'Certificate',
+      organization: 'Achievement',
+      date: '2024',
+      file: '/certificate-1.jpg',
+      image: '/certificate-1.jpg',
+    },
+    {
+      title: 'Certificate',
+      organization: 'Achievement',
+      date: '2024',
+      file: '/certificate-2.jpg',
+      image: '/certificate-2.jpg',
     },
   ];
 
@@ -28,11 +38,14 @@ function Certifications() {
       </div>
       <div className="cards-grid">
         {certificates.map((certificate) => (
-          <div key={certificate.title} className="certificate-card shadow-glow">
+          <div key={`${certificate.title}-${certificate.organization}`} className="certificate-card shadow-glow">
             <span className="badge">Certificate</span>
             <h3>{certificate.title}</h3>
             <p><strong>Organization:</strong> {certificate.organization}</p>
             <p><strong>Date:</strong> {certificate.date}</p>
+            <div className="certificate-preview">
+              <img src={certificate.image} alt={certificate.title} className="certificate-image" />
+            </div>
             <div className="certificate-footer">
               <a href={certificate.file} className="btn btn-primary" target="_blank" rel="noreferrer">
                 View Certificate

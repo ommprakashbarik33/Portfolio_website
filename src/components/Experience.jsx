@@ -9,13 +9,12 @@ function Experience() {
         <div className="timeline-card shadow-glow">
           <span className="badge">Summer Internship</span>
           <h3>CTTC — Core Java Summer Internship</h3>
-          <p>Completed a summer internship focused on Core Java development at Central Tool Room & Training Centre (CTTC).</p>
-          <p>Certificate available: Core Java Internship Certificate from CTTC.</p>
+          <p>Completed an internship focused on Core Java development, where I strengthened my understanding of programming fundamentals, project thinking, and practical coding discipline.</p>
         </div>
         <div className="timeline-card shadow-glow">
           <span className="badge">Professional Training</span>
-          <h3>Core Java Course Certificate</h3>
-          <p>Successfully completed a Core Java course with certificate completion recognized as relevant experience.</p>
+          <h3>Core Java Course Certification</h3>
+          <p>Built a strong foundation in Java concepts and programming practices through structured coursework and applied learning.</p>
         </div>
       </div>
     </section>

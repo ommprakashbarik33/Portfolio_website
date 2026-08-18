@@ -1,0 +1,14 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="url(#paint0_linear_12_2)"/>
+  <circle cx="400" cy="330" r="170" fill="#E0F2FE"/>
+  <path d="M250 740C280 620 340 560 400 560C460 560 520 620 550 740V1000H250V740Z" fill="#E0F2FE"/>
+  <path d="M180 840C230 710 300 650 400 650C500 650 570 710 620 840V1000H180V840Z" fill="#BFDBFE"/>
+  <path d="M325 290C325 240 360 200 400 200C440 200 475 240 475 290V320C475 370 440 410 400 410C360 410 325 370 325 320V290Z" fill="#1E3A8A" opacity="0.15"/>
+  <text x="400" y="930" text-anchor="middle" fill="#1E3A8A" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" letter-spacing="5">YOUR PHOTO</text>
+  <defs>
+    <linearGradient id="paint0_linear_12_2" x1="89" y1="78" x2="742" y2="932" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DBEAFE"/>
+      <stop offset="1" stop-color="#F8FAFC"/>
+    </linearGradient>
+  </defs>
+</svg>
